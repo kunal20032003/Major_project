@@ -1,0 +1,3 @@
+mongo_atlas_username = kunalpathak272_db
+mongo_atlas_password  = kunal02102006
+mongo_atlas_link = mongodb+srv://kunalpathak272_db:kunal02102006@cluster0.e87ocgz.mongodb.net/?appName=Cluster0
