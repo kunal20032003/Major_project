@@ -45,9 +45,6 @@ app.use(methodoverride("_method"));
 app.engine("ejs", ejsMate);
 app.use(express.static(path.join(__dirname,"/public")));
 
-app.get("/",(req,res) =>{
-    res.redirect("/listings");
-})
 
 const store = MongoStore.create({
     mongoUrl: Atlas_url,
@@ -96,6 +93,10 @@ app.use((req,res,next) =>{
 app.use("/listings",listingRoute);
 app.use("/listings/:id/reviews",reviewRoute);
 app.use("/",userRoute);
+
+app.get("/",(req,res) =>{
+    res.redirect("/listings");
+})
 
 app.use((req,res,next) =>{
     next(new ExpressError(404,"page not found!"));
